@@ -1,11 +1,11 @@
 {
-	"id": "sample-plugin",
-	"name": "Sample Plugin",
+	"id": "obsidian-jira-utils",
+	"name": "Jira Utils",
 	"version": "1.0.0",
 	"minAppVersion": "0.15.0",
-	"description": "Demonstrates some of the capabilities of the Obsidian API.",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
-	"fundingUrl": "https://obsidian.md/pricing",
+	"description": "Parses predefined Jira keys in your notes and converts them to links",
+	"author": "Sheryv",
+	"authorUrl": "https://github.com/Sheryv",
+	"fundingUrl": "https://github.com/Sheryv/obsidian-jira-code-parser-plugin",
 	"isDesktopOnly": false
 }
